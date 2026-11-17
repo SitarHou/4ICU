@@ -1,0 +1,4 @@
+finetune_ratios:
+- 1
+num_folds: 5
+random_seed: 42

@@ -1,0 +1,22 @@
+mimic:
+  phenotype: 1
+  mort_hosp: 1
+  mort_icu: 1
+  mortality_48h: 1
+  mortality_30d: 1
+  readmission_30: 1
+  los_3d: 1
+  los_7d: 1
+eicu:
+  phenotype: 1
+  mort_hosp: 1
+  mort_icu: 4.2
+  mortality_48h: 1
+  los_3d: 1
+  los_7d: 1
+sicdb:
+  mort_hosp: 1
+  mort_icu: 1
+  mortality_48h: 1
+  los_3d: 1
+  los_7d: 1
